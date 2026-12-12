@@ -108,16 +108,20 @@ A realistic customer dataset created for this project, with real-world problems 
 ## 📸 Visualizations
 
 ### Univariate analysis: distribution of Age, Income and Purchases
-![Distribution](screenshots/01_univariate_distribution.png)
+<img width="1526" height="400" alt="univariate_distribution" src="https://github.com/user-attachments/assets/bf8840de-07e2-4893-9a1b-2a67459b2f58" />
+
 
 ### Boxplots: checking outliers
-![Boxplots](screenshots/02_univariate_boxplots.png)
+<img width="1521" height="345" alt="univariate_boxplots" src="https://github.com/user-attachments/assets/1e275a32-b433-4b96-9a6b-2df8504a0246" />
+
 
 ### Bivariate analysis: Income vs Churn
-![Income vs Churn](screenshots/03_bivariate_income_vs_churn.png)
+<img width="1525" height="563" alt="bivariate_income_vs_churn" src="https://github.com/user-attachments/assets/b6583689-ff84-4603-9116-d22a8fad2a31" />
+
 
 ### Multivariate analysis: correlation heatmap
-![Heatmap](screenshots/04_multivariate_correlation_heatmap.png)
+<img width="928" height="807" alt="multivariate_correlation_heatmap" src="https://github.com/user-attachments/assets/ced36f8c-1c06-4be1-98bf-f707b9b7fb92" />
+
 
 ---
 
@@ -139,8 +143,7 @@ Data_Profiler_Project/
 ├── Data_Profiler.ipynb              # Main notebook (Part A to Part E)
 ├── Data_Profiler_Part_A.pdf         # Theory: data analysis, tensors, ML problem
 ├── customer_churn_dataset.csv       # Raw dataset
-├── customer_churn_dataset.json      # Same dataset in JSON format
-├── cleaned_customer_data.csv        # Dataset after cleaning
+├── customer_churn_dataset.json      # Same dataset in JSON format     
 └── screenshots/                     # EDA charts and outputs
     ├── 01_univariate_distribution.png
     ├── 02_univariate_boxplots.png
