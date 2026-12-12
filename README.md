@@ -153,24 +153,6 @@ Data_Profiler_Project/
 
 ---
 
-## ▶️ How to Run
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/<your-username>/<repo-name>.git
-   cd <repo-name>
-   ```
-2. **Install the required libraries**
-   ```bash
-   pip install pandas numpy matplotlib seaborn ydata-profiling jupyter
-   ```
-3. **Open the notebook**
-   ```bash
-   jupyter notebook Data_Profiler.ipynb
-   ```
-4. **Run all cells** (`Kernel → Restart & Run All`). Keep the dataset files in the same folder as the notebook.
-
----
 
 ## 📚 What I Learned
 
@@ -193,8 +175,6 @@ Data_Profiler_Project/
 
 ## 👤 Author
 
-**Your Name**
-BSc (IT), Semester 6
-Enrollment No: `__________`
+**Krishna Patil**
 
 ⭐ If you found this project helpful, feel free to star the repository!
